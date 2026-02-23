@@ -20,7 +20,7 @@ body {
     position: relative;
     width: 900px;
     height: 640px;
-    background-color: rgb(11, 177, 155);
+    background-color: #ffffff;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15); 
     overflow: hidden;
     color: var(--text-dark);
